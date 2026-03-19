@@ -1,0 +1,179 @@
+{
+  "heading": "G4_Addition Patterns and Input/Output Tables",
+  "topics": [
+    {
+        "heading": "Addition Patterns and Input/Output Tables",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "The first puzzle asked them to complete the pattern by filling in the blank boxes.<br>4 + ______ = 10<br>40 + ______ = 100<br>400 + ______ = 1000<br>4000 + ______ = 10000"
+    ],
+    "input": ["","","",""],
+    "answer": ["6","60","600","6000"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "As they moved ahead, the second puzzle required them to find the missing parts of the pattern.<br>4 + 5 = ______<br>40 + 50 = ______<br>400 + 500 = ______<br>4000 + 5000 = ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["9","90","900","9000"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A crystal slab showed two tables. Which table is wrong?"
+    ],
+    "options": [
+      { "text": "Table A" },
+      { "text": "Table B" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A magic mirror showed two tables. Which table is wrong?"
+    ],
+    "options": [
+      { "text": "Table A" },
+      { "text": "Table B" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "The fairy’s voice echoed as the next puzzle challenged them to complete the pattern carved into the cave wall.<br> Sophie says that the missing numbers are 4, 40, 400, 4000. Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "The next puzzle appeared on a floating scroll, asking them to complete the pattern to reveal the way forward.<br> Leo says that the missing numbers are 6, 60, 600, 6000. Is his statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A row of enchanted lanterns stood before them, and to light the way, they had to complete the pattern. <br>Sophie says that the missing numbers are 4, 40, 400, and 4000.<br> Leo says that the missing numbers are 5, 50, 500, and 5000. Who is right?"
+    ],
+    "options": [
+      { "text": "Sophie is right" },
+      { "text": "Leo is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The stars above shimmered, revealing a hidden puzzle where they had to fill in the missing parts of the pattern. <br>Sophie says that the missing numbers are 6, 60, 600, and 6000. <br>Leo says that the missing numbers are 5, 50, 500, and 5000. Who is right?"
+    ],
+    "options": [
+      { "text": "Sophie is right" },
+      { "text": "Leo is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A floating scroll showed the following table. What rule is being used?"
+    ],
+    "options": [
+      { "text": "Add 4" },
+      { "text": "Add 5" },
+      { "text": "Add 10" },
+      { "text": "Add 15" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A glowing bridge displayed the table below. Which rule is being used?"
+    ],
+    "options": [
+      { "text": "Add 4" },
+      { "text": "Add 5" },
+      { "text": "Add 6" },
+      { "text": "Add 9" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/16.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Sophie and Leo reached a glowing sign that showed two patterns. Only one of them is correct. Which of the following patterns is right?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/17.png" },
+      { "image": "./assests/images/option/18.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Sophie and Leo walked further, and another glowing board appeared. It showed two new patterns, but only one of them was correct. Which of the following patterns is right?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/19.png" },
+      { "image": "./assests/images/option/20.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "At the next turn, the glowing path displayed another pair of patterns. Sophie and Leo had to choose the correct one to keep moving. Which of the following patterns is right?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/21.png" },
+      { "image": "./assests/images/option/22.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["As Sophie and Leo stepped onto glowing stones, a board showed the following table <br>What number will fit in the empty boxes?"],
+    "type": "table",
+    "input": ["Add 25","Input","Output","_____", "55", "25", "50","40","_____"],
+    "answer": ["30","65"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["Finally, the night sky lit up with a glowing puzzle, and they had to complete the output boxes to find their way home.<br>What number will fit in the empty boxes?"],
+    "type": "table",
+    "input": ["Add 15","Input","Output","45", "60", "70", "_____","60","_____"],
+    "answer": ["85","75"]
+  }
+]
+
+
+      }
+  ]
+}

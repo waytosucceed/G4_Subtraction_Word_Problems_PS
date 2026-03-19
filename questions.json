@@ -1,0 +1,190 @@
+{
+  "heading": "G4_Subtraction Word Problems",
+  "topics": [
+    {
+        "heading": "Subtraction Word Problems",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["At the fundraiser stall, Oliver counted 932 cupcakes on a tray.<br>During the morning sale, 300 cupcakes were sold.<br>How many cupcakes are left on the tray?"],
+    "options": [
+      { "text": "602" },
+      { "text": "732" },
+      { "text": "662" },
+      { "text": "632" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["Charlotte checked the cooler and saw 870 juice bottles ready for the stall. Later, 400 bottles were purchased by students.<br>How many juice bottles remain in the cooler?"],
+    "options": [
+      { "text": "470" },
+      { "text": "570" },
+      { "text": "430" },
+      { "text": "450" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Oliver counted 856 stickers in a box at the stall.<br>Later, 20 stickers were given to students who donated money.<br>How many stickers are there now?"],
+    "options": [
+      { "text": "826" },
+      { "text": "846" },
+      { "text": "836" },
+      { "text": "856" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Charlotte checked a tray that held 743 cookies at the stall.<br>Later, the number decreased by 50 after some cookies were sold.<br>How many cookies are there now?"],
+    "options": [
+      { "text": "683" },
+      { "text": "693" },
+      { "text": "713" },
+      { "text": "723" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Oliver counted 970 bookmarks on the stall table at the school fundraiser. Later, 300 bookmarks were bought by students.<br>How many bookmarks remain on the table?"],
+    "options": [
+      { "text": "700" },
+      { "text": "770" },
+      { "text": "970" },
+      { "text": "670" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Charlotte counted 860 juice bottles in the cooler. 200 bottles were used at the fundraiser stall.<br>32 bottles were placed in a display basket.<br>How many bottles remain in the cooler?"],
+    "options": [
+      { "text": "560" },
+      { "text": "640" },
+      { "text": "600" },
+      { "text": "660" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["How many stickers remain in the box after 30 stickers were removed from the stall?<br>Oliver counted 735 stickers in a box at the stall. There were 52 snack boxes stacked near the table."],
+    "options": [
+      { "text": "705" },
+      { "text": "715" },
+      { "text": "725" },
+      { "text": "695" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["How many bookmarks remain on the stall table after the number went down by 40?<br>Charlotte counted 684 bookmarks on the stall table."],
+    "options": [
+      { "text": "634" },
+      { "text": "654" },
+      { "text": "664" },
+      { "text": "644" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["At the fundraiser stall, Oliver counted 860 coins on one shelf.<br>How many more coins does this shelf have than another shelf with 500 coins?"],
+    "options": [
+      { "text": "340" },
+      { "text": "360" },
+      { "text": "300" },
+      { "text": "320" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Charlotte counted 850 juice bottles in one cooler at the stall.<br>How many fewer bottles are there compared to another cooler with 900 bottles?"],
+    "options": [
+      { "text": "40" },
+      { "text": "60" },
+      { "text": "50" },
+      { "text": "150" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["Charlotte counted 960 cookies on one shelf at the fundraiser stall.<br>What is the difference between this shelf and another shelf that has 700 cookies?"],
+    "options": [
+      { "text": "240" },
+      { "text": "260" },
+      { "text": "280" },
+      { "text": "270" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": ["Oliver counted 640 bookmarks on one stall table.<br>What is the gap between this table and another table that has 500 bookmarks?"],
+    "options": [
+      { "text": "130" },
+      { "text": "120" },
+      { "text": "150" },
+      { "text": "140" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["After the morning sale, 740 cupcakes remained on a tray at the fundraiser stall.<br>If there were originally 900 cupcakes, how many cupcakes were sold earlier?"],
+    "options": [
+      { "text": "150" },
+      { "text": "160" },
+      { "text": "170" },
+      { "text": "180" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Charlotte saw 780 juice bottles remaining in the cooler at the stall.<br>If there were originally 1,500 bottles, how many bottles were sold earlier?"],
+    "options": [
+      { "text": "620" },
+      { "text": "700" },
+      { "text": "720" },
+      { "text": "730" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["Oliver and Charlotte checked a sales record table at the fundraiser stall.<br>How many lanterns remain after 300 lanterns were used?"],
+    "options": [
+      { "text": "650" },
+      { "text": "660" },
+      { "text": "670" },
+      { "text": "640" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["Charlotte checked another stall record showing the number of coins counted during the fundraiser.<br>What is the difference between the total coins and the used coins?"],
+    "options": [
+      { "text": "411" },
+      { "text": "511" },
+      { "text": "522" },
+      { "text": "534" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  }
+]
+
+
+      }
+  ]
+}
